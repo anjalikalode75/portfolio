@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Anjali Kalode | Portfolio</title>
+
+  <meta name="description"
+    content="Anjali Kalode - Engineering Student, Web Developer & Android Developer Portfolio" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- EmailJS SDK (for functional contact form) -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- ICON -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>💜</text></svg>">
+
+</head>
+
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-text">AK.</div>
+  </div>
+
+  <!-- PROGRESS BAR -->
+  <div id="progress-bar"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+
+    <div class="container nav-inner">
+
+      <a href="#hero" class="logo">
+        AK.
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- RIGHT -->
+      <div class="nav-right">
+
+        <!-- THEME -->
+        <button id="theme-toggle">
+          <span id="theme-icon">🌙</span>
+        </button>
+
+        <!-- MOBILE MENU -->
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav">
+
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+
+    <div class="container hero-inner">
+
+      <!-- LEFT -->
+      <div class="hero-left">
+
+        <div class="hero-badge">
+          ✦ Available for Opportunities
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <br>
+          <span>Anjali Kalode</span>
+        </h1>
+
+        <h2 class="hero-subtitle">
+          <span id="typed-text"></span>
+        </h2>
+
+        <p class="hero-description">
+          Passionate Engineering student focused on creating modern websites,
+          Android apps, and impactful real-world tech solutions with clean UI
+          and responsive design.
+        </p>
+
+        <!-- BUTTONS -->
+        <div class="hero-buttons">
+
+          <a href="Anjali_Kalode_Resume.pdf"
+            download
+            class="btn primary-btn">
+            Download Resume
+          </a>
+
+          <a href="#contact"
+            class="btn secondary-btn">
+            Contact Me
+          </a>
+
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="hero-socials">
+
+          <a href="https://github.com/anjalikalode75"
+            target="_blank">
+            GitHub
+          </a>
+
+          <a href="https://www.linkedin.com/in/anjali-kalode-b171a2331"
+            target="_blank">
+            LinkedIn
+          </a>
+
+          <a href="mailto:anjalikalode75@gmail.com">
+            Email
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="hero-right">
+
+        <div class="profile-card">
+
+          <img src="Anjali .jpeg"
+            alt="Anjali Kalode"
+            class="profile-image">
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+
+    <div class="container">
+
+      <div class="section-header">
+
+        <p class="section-tag">
+          About Me
+        </p>
+
+        <h2 class="section-title">
+          Building Creative Digital Experiences
+        </h2>
+
+      </div>
+
+      <div class="about-card">
+
+        <p>
+          I'm <strong>Anjali Kalode</strong>, a passionate Engineering student at
+          JD College of Engineering and Management, Nagpur.
+        </p>
+
+        <p>
+          I love building responsive websites, Android applications,
+          and creative digital projects that solve real-world problems.
+        </p>
+
+        <p>
+          My focus is on modern UI design, frontend development,
+          and continuously improving my technical skills.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+
+    <div class="container">
+
+      <div class="section-header">
+
+        <p class="section-tag">
+          Skills
+        </p>
+
+        <h2 class="section-title">
+          Technical Skills
+        </h2>
+
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Java</div>
+        <div class="skill-card">C Programming</div>
+        <div class="skill-card">Android Studio</div>
+        <div class="skill-card">Git & GitHub</div>
+        <div class="skill-card">Responsive Design</div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+
+    <div class="container">
+
+      <div class="section-header">
+
+        <p class="section-tag">
+          Projects
+        </p>
+
+        <h2 class="section-title">
+          Featured Project
+        </h2>
+
+      </div>
+
+      <div class="project-card">
+
+        <div class="project-content">
+
+          <h3>
+            Smart Girls Safety Alert System
+          </h3>
+
+          <p>
+            Android application designed for women safety using GPS tracking,
+            emergency alerts, and SMS notifications for quick assistance.
+          </p>
+
+          <a href="https://github.com/anjalikalode75"
+            target="_blank"
+            class="btn primary-btn">
+            View Project
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="section">
+
+    <div class="container">
+
+      <div class="resume-card">
+
+        <h2 class="section-title">
+          Resume
+        </h2>
+
+        <p>
+          Download or preview my latest resume.
+        </p>
+
+        <div class="resume-buttons">
+
+          <a href="Anjali_Kalode_Resume.pdf"
+            download
+            class="btn primary-btn">
+            Download Resume
+          </a>
+
+          <a href="Anjali_Kalode_Resume.pdf"
+            target="_blank"
+            class="btn secondary-btn">
+            View Resume
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+
+    <div class="container">
+
+      <div class="section-header">
+
+        <p class="section-tag">
+          Contact
+        </p>
+
+        <h2 class="section-title">
+          Let's Connect
+        </h2>
+
+      </div>
+
+      <div class="contact-wrapper">
+
+        <!-- LEFT -->
+        <div class="contact-info">
+
+          <h3>
+            Get In Touch
+          </h3>
+
+          <p>
+            Feel free to contact me for collaborations,
+            internships, projects, or opportunities.
+          </p>
+
+          <div class="contact-item">
+            📧 anjalikalode75@gmail.com
+          </div>
+
+          <div class="contact-item">
+            📍 Maharashtra, India
+          </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="contact-form-box">
+
+          <form id="contact-form">
+
+  <div class="form-group">
+    <input
+      type="text"
+      name="name"
+      placeholder="Your Name"
+      required
+    >
+  </div>
+
+  <div class="form-group">
+    <input
+      type="email"
+      name="email"
+      placeholder="Your Email"
+      required
+    >
+  </div>
+
+  <div class="form-group">
+    <input
+      type="text"
+      name="subject"
+      placeholder="Subject"
+      required
+    >
+  </div>
+
+  <div class="form-group">
+    <textarea
+      name="message"
+      rows="6"
+      placeholder="Your Message"
+      required
+    ></textarea>
+  </div>
+
+  <button type="submit" class="btn primary-btn">
+    Send Message
+  </button>
+
+</form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="container footer-inner">
+
+      <h3>
+        Anjali Kalode
+      </h3>
+
+      <p>
+        Engineering Student • Web Developer • Android Developer
+      </p>
+
+      <div class="footer-links">
+
+        <a href="https://github.com/anjalikalode75"
+          target="_blank">
+          GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/anjali-kalode-b171a2331"
+          target="_blank">
+          LinkedIn
+        </a>
+
+      </div>
+
+      <p class="copyright">
+        © <span id="year"></span> Anjali Kalode. All Rights Reserved.
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

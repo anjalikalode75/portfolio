@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | Anjali Kalode</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <section class="section" style="min-height:100vh;display:flex;align-items:center;">
+    <div class="container">
+      <div class="contact-form-box" style="max-width:480px;margin:0 auto;">
+        <div class="section-header" style="text-align:center;">
+          <p class="section-tag">Get Started</p>
+          <h2 class="section-title">Create Account</h2>
+        </div>
+        <form id="signup-form">
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <input type="password" name="password" placeholder="Password (min 6 chars)" required minlength="6" />
+          </div>
+          <button type="submit" class="btn primary-btn" style="width:100%;">Sign Up</button>
+        </form>
+        <p style="text-align:center;margin-top:20px;">
+          Already have an account?
+          <a href="login.html" style="color:var(--accent,#8b5cf6);font-weight:600;">Login</a>
+        </p>
+        <p style="text-align:center;margin-top:10px;">
+          <a href="index.html" style="opacity:.7;">← Back to Portfolio</a>
+        </p>
+      </div>
+    </div>
+  </section>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
